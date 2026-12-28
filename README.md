@@ -1,4 +1,9 @@
 
+Check out the live application here:
+
+https://whatsapp-chat-analyzer-bvappadtdp5djqvyyey22oi.streamlit.app/
+
+
 # WhatsApp Chat Analyzer
 
 ## Project Description
